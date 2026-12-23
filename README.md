@@ -75,5 +75,5 @@ src/
 - JWT token authentication
 
 ## Author
-Ochogwu Emmanuel
-emmyochogwu@gmail.com
+Samuel Onoh
+samuelonoh12345@gmail.com
